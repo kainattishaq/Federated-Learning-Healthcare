@@ -1,0 +1,5 @@
+Hospital,Training Samples,Testing Samples,Class 0,Class 1,Total,Disease Percentage
+Hospital 1,199,104,164,139,303,45.87
+Hospital 2,172,89,163,98,261,37.55
+Hospital 3,30,16,1,45,46,97.83
+Hospital 4,85,45,29,101,130,77.69
